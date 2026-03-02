@@ -1,0 +1,148 @@
+﻿/* ============================================
+   BUSCADOR — Estilos formales, legibles
+   ============================================ */
+
+body {
+    background-color: #f0f2f5;
+    color: #1e2130;
+}
+
+.buscador-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 2rem 1rem;
+    min-height: 80vh;
+}
+
+.buscador-card {
+    background-color: #ffffff;
+    border: 1px solid #d1d9e6;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 900px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+}
+
+.buscador-header {
+    background-color: #f7f8fc;
+    padding: 1.75rem 2.5rem 1.25rem;
+    border-bottom: 1px solid #d1d9e6;
+}
+
+.buscador-title {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #1e2130;
+    margin-bottom: 0.4rem;
+    letter-spacing: 0.02em;
+}
+
+.buscador-subtitle {
+    font-size: 0.875rem;
+    color: #5a6478;
+    margin-bottom: 0;
+    line-height: 1.6;
+}
+
+.buscador-body {
+    padding: 2rem 2.5rem;
+}
+
+.buscador-search-group {
+    position: relative;
+    margin-bottom: 1.75rem;
+    max-width: 480px;
+}
+
+.buscador-search-icon {
+    position: absolute;
+    left: 0.9rem;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 1.2rem;
+    color: #9ba5b7;
+    pointer-events: none;
+    user-select: none;
+}
+
+.buscador-input {
+    background-color: #f7f8fc;
+    border: 1px solid #c8d0df;
+    border-radius: 8px;
+    color: #1e2130;
+    padding: 0.65rem 1rem 0.65rem 2.5rem;
+    font-size: 0.95rem;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    outline: none;
+    width: 100%;
+}
+
+.buscador-input::placeholder {
+    color: #9ba5b7;
+}
+
+.buscador-input:focus {
+    background-color: #ffffff;
+    border-color: #4f46e5;
+    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.12);
+}
+
+.buscador-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.92rem;
+}
+
+.buscador-table thead tr {
+    background-color: #f0f2f7;
+    border-bottom: 2px solid #d1d9e6;
+}
+
+.buscador-table thead th {
+    padding: 0.85rem 1.25rem;
+    text-align: left;
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: #7b869a;
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+}
+
+.buscador-table tbody tr {
+    border-bottom: 1px solid #e8ecf2;
+    transition: background-color 0.15s ease;
+}
+
+.buscador-table tbody tr:hover {
+    background-color: #f3f4f8;
+}
+
+.buscador-table tbody td {
+    padding: 0.9rem 1.25rem;
+    color: #374151;
+    vertical-align: middle;
+}
+
+.buscador-htmx-note {
+    background-color: #f7f8fc;
+    border-top: 1px solid #d1d9e6;
+    padding: 0.85rem 2.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-size: 0.8rem;
+    color: #7b869a;
+}
+
+.htmx-badge {
+    background-color: #eef2ff;
+    border: 1px solid #818cf8;
+    color: #4f46e5;
+    font-size: 0.7rem;
+    font-weight: 700;
+    padding: 0.15em 0.5em;
+    border-radius: 4px;
+    letter-spacing: 0.08em;
+}

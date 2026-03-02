@@ -1,0 +1,54 @@
+﻿@model List<Tarea>
+@{
+    ViewData["Title"] = "Gestión de Tareas";
+}
+
+<link rel="stylesheet" href="~/css/Tareas.css" asp-append-version="true" />
+
+<div class="tareas-wrapper">
+    <div class="tareas-card">
+        <div class="tareas-header">
+            <h2 class="tareas-title">Gestión de Tareas</h2>
+            <p class="tareas-subtitle">
+                Intenta borrar una fila. Observa cómo HTMX pide confirmación y elimina el elemento del DOM.
+            </p>
+        </div>
+
+        <div class="tareas-body">
+            <table class="tareas-table">
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Descripción</th>
+                        <th>Acción</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var tarea in Model)
+                    {
+                        <tr id="fila-tarea-@tarea.Id">
+                            <td class="tareas-id">@tarea.Id</td>
+                            <td>@tarea.Descripcion</td>
+                            <td class="tareas-accion">
+
+                                <button hx-delete="/Home/Borrar/@tarea.Id"
+                                        hx-target="#fila-tarea-@tarea.Id"
+                                        hx-swap="outerHTML"
+                                        hx-confirm="¿Estás seguro de borrar la tarea @tarea.Id?"
+                                        class="tareas-btn-eliminar">
+                                    🗑️ Eliminar
+                                </button>
+
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+
+        <div class="tareas-htmx-note">
+            <span class="htmx-badge">HTMX</span>
+            <span>DELETE con confirmación nativa — <code>hx-delete</code> + <code>hx-swap="outerHTML"</code></span>
+        </div>
+    </div>
+</div>

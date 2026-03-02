@@ -1,0 +1,39 @@
+﻿@{
+    ViewData["Title"] = "Registro";
+}
+
+<link rel="stylesheet" href="~/css/Registro.css" asp-append-version="true" />
+
+<div class="registro-wrapper">
+    <div class="registro-card">
+        <div class="registro-header">
+            <h2 class="registro-title">Crear nueva cuenta</h2>
+            <p class="registro-subtitle">
+                Prueba a escribir <code>"admin"</code> o <code>"juan99"</code> para ver la validación en tiempo real.
+            </p>
+        </div>
+
+        <div class="registro-body">
+            <div class="registro-field">
+                <label class="registro-label">Nombre de Usuario</label>
+
+                <input type="text"
+                       name="username"
+                       class="registro-input"
+                       placeholder="Ej: mario123"
+                       hx-post="/Home/VerificarUsuario"
+                       hx-trigger="keyup changed delay:500ms"
+                       hx-target="#resultado-validacion" />
+
+                <div id="resultado-validacion" class="registro-validacion"></div>
+            </div>
+
+            <button class="registro-btn">Registrarse</button>
+        </div>
+
+        <div class="registro-htmx-note">
+            <span class="htmx-badge">HTMX</span>
+            <span>Validación asíncrona sin recargar la página</span>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,45 @@
+﻿@model List<string>
+@{
+    ViewData["Title"] = "Buscador en Vivo";
+}
+
+<link rel="stylesheet" href="~/css/Buscador.css" asp-append-version="true" />
+
+<div class="buscador-wrapper">
+    <div class="buscador-card">
+        <div class="buscador-header">
+            <h2 class="buscador-title">Buscador de Productos</h2>
+            <p class="buscador-subtitle">Los resultados se actualizan en tiempo real, sin recargar la página.</p>
+        </div>
+
+        <div class="buscador-body">
+            <div class="buscador-search-group">
+                <span class="buscador-search-icon">⌕</span>
+
+                <input type="text"
+                       name="busqueda"
+                       class="buscador-input"
+                       placeholder="Busca un producto (ej: Logitech, Mac...)"
+                       hx-get="/Home/Buscar"
+                       hx-trigger="keyup changed delay:300ms"
+                       hx-target="#cuerpo-tabla" />
+            </div>
+
+            <table class="buscador-table">
+                <thead>
+                    <tr>
+                        <th>Nombre del Producto</th>
+                    </tr>
+                </thead>
+                <tbody id="cuerpo-tabla">
+                    <partial name="_ResultadosBusqueda" model="Model" />
+                </tbody>
+            </table>
+        </div>
+
+        <div class="buscador-htmx-note">
+            <span class="htmx-badge">HTMX</span>
+            <span>Petición GET parcial al servidor con cada pulsación</span>
+        </div>
+    </div>
+</div>

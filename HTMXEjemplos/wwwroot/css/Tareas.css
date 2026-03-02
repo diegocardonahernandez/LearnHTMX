@@ -1,0 +1,161 @@
+﻿/* ============================================
+   TAREAS — Estilos formales, legibles
+   ============================================ */
+
+body {
+    background-color: #f0f2f5;
+    color: #1e2130;
+}
+
+.tareas-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 2rem 1rem;
+    min-height: 80vh;
+}
+
+.tareas-card {
+    background-color: #ffffff;
+    border: 1px solid #d1d9e6;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 820px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+}
+
+/* ── Header ───────────────────────────────── */
+
+.tareas-header {
+    background-color: #f7f8fc;
+    padding: 1.75rem 2.5rem 1.25rem;
+    border-bottom: 1px solid #d1d9e6;
+}
+
+.tareas-title {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #1e2130;
+    margin-bottom: 0.4rem;
+    letter-spacing: 0.02em;
+}
+
+.tareas-subtitle {
+    font-size: 0.875rem;
+    color: #5a6478;
+    margin-bottom: 0;
+    line-height: 1.6;
+}
+
+/* ── Body ─────────────────────────────────── */
+
+.tareas-body {
+    padding: 2rem 2.5rem;
+}
+
+/* ── Tabla ────────────────────────────────── */
+
+.tareas-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.92rem;
+}
+
+.tareas-table thead tr {
+    background-color: #f0f2f7;
+    border-bottom: 2px solid #d1d9e6;
+}
+
+.tareas-table thead th {
+    padding: 0.85rem 1.25rem;
+    text-align: left;
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: #7b869a;
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+}
+
+.tareas-table tbody tr {
+    border-bottom: 1px solid #e8ecf2;
+    transition: background-color 0.15s ease;
+}
+
+.tareas-table tbody tr:hover {
+    background-color: #f3f4f8;
+}
+
+.tareas-table tbody td {
+    padding: 0.9rem 1.25rem;
+    color: #374151;
+    vertical-align: middle;
+}
+
+.tareas-id {
+    font-weight: 600;
+    color: #7b869a;
+    width: 60px;
+}
+
+.tareas-accion {
+    width: 130px;
+    text-align: center;
+}
+
+/* ── Botón eliminar ───────────────────────── */
+
+.tareas-btn-eliminar {
+    background-color: #fff1f2;
+    color: #be123c;
+    border: 1px solid #fecdd3;
+    border-radius: 7px;
+    padding: 0.4rem 0.9rem;
+    font-size: 0.82rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.1s ease;
+    white-space: nowrap;
+}
+
+.tareas-btn-eliminar:hover {
+    background-color: #ffe4e6;
+    border-color: #fda4af;
+}
+
+.tareas-btn-eliminar:active {
+    transform: scale(0.97);
+}
+
+/* ── Nota HTMX ────────────────────────────── */
+
+.tareas-htmx-note {
+    background-color: #f7f8fc;
+    border-top: 1px solid #d1d9e6;
+    padding: 0.85rem 2.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-size: 0.8rem;
+    color: #7b869a;
+}
+
+.tareas-htmx-note code {
+    background-color: #eef2ff;
+    color: #4f46e5;
+    padding: 0.1em 0.4em;
+    border-radius: 4px;
+    font-size: 0.85em;
+}
+
+.htmx-badge {
+    background-color: #eef2ff;
+    border: 1px solid #818cf8;
+    color: #4f46e5;
+    font-size: 0.7rem;
+    font-weight: 700;
+    padding: 0.15em 0.5em;
+    border-radius: 4px;
+    letter-spacing: 0.08em;
+    flex-shrink: 0;
+}

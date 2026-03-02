@@ -1,0 +1,17 @@
+﻿@model List<string>
+
+@if (Model == null)
+{
+    <tr>
+        <td colspan="2" class="text-center text-danger fw-bold">No se encontraron productos 😢</td>
+    </tr>
+}
+else
+{
+    @foreach (var producto in Model)
+    {
+        <tr>
+            <td>@producto</td>
+        </tr>
+    }
+}
